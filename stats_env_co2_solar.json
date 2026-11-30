@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:44:51.508Z",
+  "updated_at": "2026-11-30T20:50:58.556Z",
   "co2": {
     "weekly_ppm": 22,
     "week_begin": "2026-01-11",
@@ -19,14 +19,14 @@
       "lon": 12.4964
     },
     "period": {
-      "start": "20261123",
-      "end": "20261129"
+      "start": "20261124",
+      "end": "20261130"
     },
-    "average_irradiance_mj_m2_day": 2.08,
-    "average_irradiance_kwh_m2_day": 0.58,
+    "average_irradiance_mj_m2_day": 1.73,
+    "average_irradiance_kwh_m2_day": 0.48,
     "panel_efficiency_assumed": 0.2,
-    "available_energy_kwh_m2_day": 0.116,
-    "available_power_kw": 0.005,
+    "available_energy_kwh_m2_day": 0.096,
+    "available_power_kw": 0.004,
     "error": null
   },
   "errors": {
@@ -34,5 +34,5 @@
     "temperature": null,
     "solar": null
   },
-  "_touched_at": "2026-11-29T16:44:51.508Z"
+  "_touched_at": "2026-11-30T20:50:58.556Z"
 }
