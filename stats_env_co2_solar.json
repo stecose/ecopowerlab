@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12T01:10:40.901Z",
+  "updated_at": "2026-12-12T23:43:08.249Z",
   "co2": {
-    "weekly_ppm": 29,
-    "week_begin": "2026-01-11",
+    "weekly_ppm": 6,
+    "week_begin": "2026-01-12",
     "monthly_ppm": 2026.7917,
     "month": "2026-10",
     "error": null
@@ -34,5 +34,5 @@
     "temperature": null,
     "solar": null
   },
-  "_touched_at": "2026-12-12T01:10:40.901Z"
+  "_touched_at": "2026-12-12T23:43:08.249Z"
 }
