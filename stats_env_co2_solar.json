@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T15:05:06.738Z",
+  "updated_at": "2026-12-28T18:34:36.079Z",
   "co2": {
     "weekly_ppm": 20,
     "week_begin": "2026-01-12",
-    "monthly_ppm": null,
-    "month": null,
-    "error": "fetch failed"
+    "monthly_ppm": 2026.875,
+    "month": "2026-11",
+    "error": null
   },
   "temperature": {
     "global_monthly_anomaly_c": 1.72,
@@ -19,20 +19,20 @@
       "lon": 12.4964
     },
     "period": {
-      "start": "20261221",
-      "end": "20261227"
+      "start": "20261222",
+      "end": "20261228"
     },
-    "average_irradiance_mj_m2_day": 1.41,
-    "average_irradiance_kwh_m2_day": 0.39,
+    "average_irradiance_mj_m2_day": 1.77,
+    "average_irradiance_kwh_m2_day": 0.49,
     "panel_efficiency_assumed": 0.2,
-    "available_energy_kwh_m2_day": 0.078,
-    "available_power_kw": 0.003,
+    "available_energy_kwh_m2_day": 0.098,
+    "available_power_kw": 0.004,
     "error": null
   },
   "errors": {
-    "co2": "fetch failed",
+    "co2": null,
     "temperature": null,
     "solar": null
   },
-  "_touched_at": "2026-12-27T15:05:06.739Z"
+  "_touched_at": "2026-12-28T18:34:36.079Z"
 }
